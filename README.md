@@ -73,5 +73,5 @@ The authors defined the analytical design, reviewed and executed the code, verif
 
 ## Citation and licence
 
-Code: MIT (see `LICENSE`). Please cite the manuscript `[REFERENCE]` and this repository (`CITATION.cff`; archived at Zenodo: `[DOI]`).
-Contact: `[NAME, e-mail]`.
+Code: MIT (see `LICENSE`). Please cite the manuscript `Not published yet` and this repository (`CITATION.cff`; archived at Zenodo: `10.5281/zenodo.24591979`).
+Contact: `Alan Talevi, atalevi@biol.unlp.edu.ar`.
