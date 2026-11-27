@@ -14,7 +14,7 @@ This repository reproduces **only** the analyses shown in the manuscript:
 ## Quick start
 
 ```bash
-git clone <this repository>
+git clone tcruzi-chembl-stage-analysis
 cd tcruzi-chembl-stage-analysis
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements-tested.txt      # or requirements.txt for newer versions
