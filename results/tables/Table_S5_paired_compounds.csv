@@ -1,0 +1,4 @@
+Category A,Category B,Compounds in both,Spearman rho,Median delta pAct (A-B),Wilcoxon p
+Amastigote (incl. trypomastigote in cells),Circulating trypomastigote,294,0.434,0.132,0.0
+Amastigote (incl. trypomastigote in cells),Epimastigote,407,0.66,0.096,0.0
+Circulating trypomastigote,Epimastigote,377,0.431,-0.064,0.0

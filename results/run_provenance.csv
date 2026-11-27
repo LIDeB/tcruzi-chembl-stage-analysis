@@ -1,0 +1,18 @@
+Item,Value
+Input file,DOWNLOAD-33Iu5_5DVmDWpMou6TSNVfTLjotb5gghERmtrP7Ci2w_eq_.tsv
+Original file name (ChEMBL web interface),DOWNLOAD-33Iu5_5DVmDWpMou6TSNVfTLjotb5gghERmtrP7Ci2w_eq_.tsv
+SHA-256 of input,0dbff68907c862539bc8eb14f4f234eb6580a88bfd258644c94b352daaef50de
+Download date,2026-11-17
+ChEMBL release,ChEMBL 37
+Rows / columns in input,18413 / 49
+Pipeline version,2.0-manuscript
+Run date (UTC),2026-11-25 17:48
+Random seed (bootstrap),20261117
+Bootstrap resamples,5000
+Python,3.13.18
+OS,Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+pandas,3.0.5
+numpy,2.5.3
+scipy,1.18.1
+matplotlib,3.11.2
+RDKit,2026.09.2

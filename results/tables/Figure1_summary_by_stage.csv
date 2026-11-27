@@ -1,0 +1,4 @@
+Stage,Measurements,Compounds,Assays,Documents/sources,Median (µM),IQR low (µM),IQR high (µM),% < 10 µM,% < 1 µM,% < 100 nM
+Amastigote (incl. trypomastigote in cells),5871,4102,400,292,4.4,0.61,19.953,63.286,29.863,11.141
+Circulating trypomastigote,1454,1107,170,116,25.7,7.585,79.914,28.997,4.968,1.084
+Epimastigote,2691,1908,258,180,15.0,5.9,36.0,37.579,5.241,0.734

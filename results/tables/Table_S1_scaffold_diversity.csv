@@ -1,0 +1,4 @@
+Category,Compounds,Acyclic/invalid compounds,Ring-containing compounds,Murcko scaffolds,Generic (CSK) scaffolds,Scaffolds per compound,Singleton scaffolds (% of scaffolds),Compounds in singleton scaffolds (%),Top-1 scaffold (% compounds),Top-5 (%),Top-10 (%),Effective no. of scaffolds (1/sum p^2),Largest scaffold
+Amastigote (incl. trypomastigote in cells),4102,32,4070,2084,1351,0.512,75.192,38.501,1.4,5.528,8.722,525.77,c1ccccc1
+Circulating trypomastigote,1107,3,1104,372,267,0.337,62.366,21.014,4.891,16.033,25.181,92.083,c1ccccc1
+Epimastigote,1908,15,1893,671,480,0.354,65.425,23.191,5.177,14.369,21.289,119.238,c1ccccc1

@@ -1,0 +1,4 @@
+Category A,Category B,Scaffolds A,Scaffolds B,Shared,Jaccard,% compounds of A in shared scaffolds,% compounds of B in shared scaffolds
+Amastigote (incl. trypomastigote in cells),Circulating trypomastigote,2084,372,137,0.059,10.369,45.199
+Amastigote (incl. trypomastigote in cells),Epimastigote,2084,671,189,0.074,13.98,46.54
+Circulating trypomastigote,Epimastigote,372,671,152,0.171,46.92,36.978

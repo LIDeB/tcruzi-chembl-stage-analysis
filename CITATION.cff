@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Code and data for: T. cruzi phenotypic bioactivity in ChEMBL 37 (Figure 1 and Supplementary scaffold analysis)"
+authors:
+  - family-names: "Talevi"
+    given-names: "Alan"
+  - family-names: "Alonso"
+    given-names: "Joaquín"
+  - family-names: "Alberca"
+    given-names: "Lucas N."
+  - family-names: "Alonso"
+    given-names: "Guillermo D."
+version: "1.0.0"
+date-released: "2026-11-25"
+license: MIT
+repository-code: "https://github.com/LIDeB/tcruzi-chembl-stage-analysis"
+# Después de crear el release en Zenodo, agregar la línea:
+# doi: "10.5281/zenodo.XXXXXXX"

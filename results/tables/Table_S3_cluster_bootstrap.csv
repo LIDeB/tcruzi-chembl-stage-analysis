@@ -1,0 +1,4 @@
+Category,Compounds,Clusters (scaffolds),Median (µM),Median 95% CI low,Median 95% CI high,% < 10 µM,% < 10 µM CI low,% < 10 µM CI high,% < 1 µM,% < 1 µM CI low,% < 1 µM CI high
+Amastigote (incl. trypomastigote in cells),4102,2116,4.4,3.5,5.6,63.286,60.168,66.264,29.863,26.541,33.342
+Circulating trypomastigote,1107,375,25.7,20.5,36.3,28.997,23.641,34.365,4.968,2.976,7.148
+Epimastigote,1908,686,15.0,13.0,17.4,37.579,33.185,42.201,5.241,3.738,7.023

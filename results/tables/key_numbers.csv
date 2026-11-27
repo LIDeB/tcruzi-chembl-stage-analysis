@@ -1,0 +1,26 @@
+key,value,description
+raw_rows,18413.0,Rows in the raw ChEMBL export
+analysis_rows_all_categories,13746.0,"Quantitative ('=') phenotypic rows, all stage categories"
+stage_inferred_measurements,10016.0,"Measurements with inferred stage (amastigote, circulating, epimastigote)"
+stage_inferred_unique_compounds,6217.0,Unique compounds with inferred stage
+compound_stage_values,7117.0,"Per-compound, per-stage values (Figure 1; Tables S1-S3)"
+compounds_in_1_stage,5495.0,Compounds measured in one stage
+compounds_in_2_stages,544.0,Compounds measured in two stages
+compounds_in_3_stages,178.0,Compounds measured in three stages
+all_stages_median_uM,9.31,Median of the compound-stage values (µM; computed on pAct and back-transformed)
+all_stages_IQR_low_uM,1.8,"IQR, 25th percentile of potency (µM)"
+all_stages_IQR_high_uM,31.623,"IQR, 75th percentile of potency (µM)"
+all_stages_pct_lt_10uM,51.061,% of compound-stage values < 10 µM
+all_stages_pct_lt_1uM,19.39,% of compound-stage values < 1 µM
+all_stages_pct_lt_100nM,6.787,% of compound-stage values < 100 nM
+reclassified_assays,22.0,"Assays 'infected in...' read on free parasites, reassigned to circulating trypomastigote"
+reclassified_measurements,263.0,Measurements in those assays
+benznidazole_amastigote_n,229.0,"Benznidazole measurements, amastigote category"
+benznidazole_amastigote_P90_over_P10,20.598,Fold range between 10th and 90th percentile
+top_source_pct_of_amastigote_rows,27.423,Largest single source in amastigote rows: CHEMBL3430912
+figS2_n_compounds,294.0,Compounds in Figure S2
+figS2_spearman_rho,0.434,"Spearman rho, amastigote vs circulating"
+figS2_median_delta_pAct,0.132,Median delta pAct (amastigote - circulating)
+figS2_pct_within_1_log,80.952,% of compounds within ±1 log unit
+figS2_n_identical_values,5.0,Compounds with identical value in both stages
+invalid_or_unparsable_smiles,6.0,Molecules with unparsable SMILES (treated as singleton clusters)

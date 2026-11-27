@@ -1,0 +1,7 @@
+Restriction,Category,Shared scaffolds,Compounds,Scaffolds with data,Median (µM) compound-level,IQR low,IQR high,% < 10 µM,% < 1 µM,Median (µM) scaffold-level
+scaffolds present in all 3 stages,Amastigote (incl. trypomastigote in cells),82,289,82,9.5,2.29,22.8,51.211,11.419,10.249
+scaffolds present in all 3 stages,Circulating trypomastigote,82,355,82,17.1,4.745,41.85,38.31,5.915,17.0
+scaffolds present in all 3 stages,Epimastigote,82,504,82,16.885,7.06,33.15,33.333,2.778,12.952
+scaffolds present in >=2 stages,Amastigote (incl. trypomastigote in cells),314,702,244,10.0,2.8,28.75,49.43,10.541,10.249
+scaffolds present in >=2 stages,Circulating trypomastigote,314,662,207,18.649,5.225,47.549,36.103,6.193,16.8
+scaffolds present in >=2 stages,Epimastigote,314,1077,259,17.6,6.65,40.6,33.89,3.435,12.01

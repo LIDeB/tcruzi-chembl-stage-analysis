@@ -1,0 +1,6 @@
+Step,Rows,Unique compounds
+"Raw ChEMBL export (IC50 + EC50, target T. cruzi)",18413,12011
+Excluding host-cell cytotoxicity counter-screen and in vivo rows,17805,11998
+... with a numeric value,16769,11422
+"... censored values (>, >=, <) excluded = analysis set",13746,9138
+"... of which parasite stage inferred (amastigote, circulating trypomastigote, epimastigote) = Figure 1",10016,6217

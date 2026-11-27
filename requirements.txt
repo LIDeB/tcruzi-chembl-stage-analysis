@@ -1,0 +1,8 @@
+# minimum versions; exact versions used for the published results are in requirements-tested.txt
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pillow>=10.0
+rdkit>=2023.9
+python-docx>=1.1
