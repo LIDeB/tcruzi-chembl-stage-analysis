@@ -14,5 +14,4 @@ version: "1.0.0"
 date-released: "2026-11-25"
 license: MIT
 repository-code: "https://github.com/LIDeB/tcruzi-chembl-stage-analysis"
-# Después de crear el release en Zenodo, agregar la línea:
-# doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.24591979"
